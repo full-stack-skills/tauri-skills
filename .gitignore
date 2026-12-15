@@ -126,6 +126,7 @@ Servers
 .claude
 .claude/
 AGENTS.md
+!/AGENTS.md
 CLAUDE.md
 .agentscope/
 .mimocode/
